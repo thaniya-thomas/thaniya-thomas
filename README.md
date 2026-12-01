@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Thaniya Thomas 👋
 
-<!--
-**thaniya-thomas/thaniya-thomas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack .NET Developer | 5 Years of Experience
 
-Here are some ideas to get you started:
+I'm a software developer with 5 years of experience building and maintaining web applications using .NET, Angular, and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Backend:** C#, .NET, ASP.NET Core, Web API
+- **Frontend:** Angular, TypeScript, JavaScript, HTML, CSS
+- **Database:** Microsoft SQL Server
+- **Tools:** Git, Visual Studio, VS Code
+
+### 💼 Professional Focus
+
+- Developing RESTful APIs and backend services
+- Building frontend applications using Angular
+- Database design, SQL queries, and stored procedures
+- Troubleshooting and improving application performance
+- Developing scalable and maintainable applications
+
+### 📫 Connect with me
+
+- LinkedIn: [Add your LinkedIn profile link here](https://www.linkedin.com/in/thaniya-thomas-064a45217?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- Email: thaniyathomas05@gmail.com
+
